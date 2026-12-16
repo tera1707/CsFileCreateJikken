@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<vegetables>
+	<vegetable>
+		<name>キャベツ</name>
+		<price>198</price>
+	</vegetable>
+	<vegetable>
+		<name>にんじん</name>
+		<price>158</price>
+	</vegetable>
+	<vegetable>
+		<name>じゃがいも</name>
+		<price>298</price>
+	</vegetable>
+	<vegetable>
+		<name>玉ねぎ</name>
+		<price>248</price>
+	</vegetable>
+</vegetables>
